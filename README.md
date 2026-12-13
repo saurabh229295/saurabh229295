@@ -8,7 +8,7 @@
 <!-- DUAL ANIMATED TYPING SVGs -->
 <p>
   <a href="https://github.com/saurabh229295">
-    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&duration=3200&pause=900&color=D97706&center=true&vCenter=true&width=900&lines=DevOps+Network+Engineer+%7C+Cloud+Solutions+Architect;Kubernetes+(AKS)+%26+Docker+Platform+Specialist;Terraform+IaC+%7C+Zero-Trust+Hub-Spoke+Networking" alt="Senior Role Titles" />
+    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&duration=3200&pause=900&color=D97706&center=true&vCenter=true&width=900&lines=DevOps+Engineer+%7C+Cloud+Solutions+Architect;Kubernetes+(AKS)+%26+Docker+Platform+Specialist;Terraform+IaC+%7C+Zero-Trust+Hub-Spoke+Networking" alt="Senior Role Titles" />
   </a>
   <br />
   <a href="https://github.com/saurabh229295">
