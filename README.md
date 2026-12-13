@@ -3,47 +3,47 @@
 <!-- ========================================================================= -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:1E3A8A,100:00D2FF&height=210&section=header&text=Saurabh%20Kumar&fontSize=56&fontColor=F8FAFC&fontAlignY=38&desc=DevOps%20Network%20Engineer%20%7C%20Cloud%2C%20Kubernetes%20%26%20Zero-Trust%20Infrastructure&descAlignY=62&descSize=18&animation=twinkling&fontFamily=Outfit" width="100%" alt="Saurabh Kumar Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:18181B,55:27272A,100:D97706&height=210&section=header&text=Saurabh%20Kumar&fontSize=56&fontColor=FAFAFA&fontAlignY=38&desc=DevOps%20Network%20Engineer%20%7C%20Cloud%2C%20Kubernetes%20%26%20Zero-Trust%20Infrastructure&descAlignY=62&descSize=18&animation=twinkling&fontFamily=Outfit" width="100%" alt="Saurabh Kumar Banner" />
 
 <!-- DUAL ANIMATED TYPING SVGs -->
 <p>
   <a href="https://github.com/saurabh229295">
-    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&duration=3200&pause=900&color=00D2FF&center=true&vCenter=true&width=900&lines=DevOps+Network+Engineer+%7C+Cloud+Solutions+Architect;Kubernetes+(AKS)+%26+Docker+Platform+Specialist;Terraform+IaC+%7C+Zero-Trust+Hub-Spoke+Networking" alt="Senior Role Titles" />
+    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&duration=3200&pause=900&color=F59E0B&center=true&vCenter=true&width=900&lines=DevOps+Network+Engineer+%7C+Cloud+Solutions+Architect;Kubernetes+(AKS)+%26+Docker+Platform+Specialist;Terraform+IaC+%7C+Zero-Trust+Hub-Spoke+Networking" alt="Senior Role Titles" />
   </a>
   <br />
   <a href="https://github.com/saurabh229295">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3500&pause=1000&color=A78BFA&center=true&vCenter=true&width=900&lines=Hub-Spoke+Firewalls+%E2%80%A2+Private+AKS+%E2%80%A2+Multi-Stage+Docker+%E2%80%A2+Helm;DevSecOps+Pipelines+%E2%80%A2+Drift+Detection+%E2%80%A2+FinOps+%26+Prometheus+Observability" alt="Key Architectural Focus Areas" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3500&pause=1000&color=D4D4D8&center=true&vCenter=true&width=900&lines=Hub-Spoke+Firewalls+%E2%80%A2+Private+AKS+%E2%80%A2+Multi-Stage+Docker+%E2%80%A2+Helm;DevSecOps+Pipelines+%E2%80%A2+Drift+Detection+%E2%80%A2+FinOps+%26+Prometheus+Observability" alt="Key Architectural Focus Areas" />
   </a>
 </p>
 
 <!-- EXECUTIVE IMPACT METRIC BADGES -->
 <p>
-  <img src="https://img.shields.io/badge/IaC_Automation-100%25_Terraform_%26_Bicep-0A1120?style=for-the-badge&logo=terraform&logoColor=7B42BC" alt="IaC Automation" />
-  <img src="https://img.shields.io/badge/Target_Availability-99.95%25_SLA-0A1120?style=for-the-badge&logo=kubernetes&logoColor=00D2FF" alt="Target Availability" />
-  <img src="https://img.shields.io/badge/FinOps_Efficiency-30%25%2B_Cost_Savings-0A1120?style=for-the-badge&logo=prometheus&logoColor=10B981" alt="FinOps Efficiency" />
-  <img src="https://img.shields.io/badge/Zero_Trust-Private_AKS_%26_AzFW-0A1120?style=for-the-badge&logo=microsoftazure&logoColor=38BDF8" alt="Zero Trust" />
+  <img src="https://img.shields.io/badge/IaC_Automation-100%25_Terraform_%26_Bicep-18181B?style=for-the-badge&logo=terraform&logoColor=F59E0B" alt="IaC Automation" />
+  <img src="https://img.shields.io/badge/Target_Availability-99.95%25_SLA-18181B?style=for-the-badge&logo=kubernetes&logoColor=F59E0B" alt="Target Availability" />
+  <img src="https://img.shields.io/badge/FinOps_Efficiency-30%25%2B_Cost_Savings-18181B?style=for-the-badge&logo=prometheus&logoColor=F59E0B" alt="FinOps Efficiency" />
+  <img src="https://img.shields.io/badge/Zero_Trust-Private_AKS_%26_AzFW-18181B?style=for-the-badge&logo=microsoftazure&logoColor=F59E0B" alt="Zero Trust" />
 </p>
 
 <!-- QUICK NAVIGATION BAR -->
 <p>
-  <a href="#featured-enterprise-repositories--architecture-projects"><img src="https://img.shields.io/badge/Flagship_Repos-1E293B?style=flat-square&logo=github&logoColor=00D2FF" alt="Flagship Repos" /></a>
-  <a href="#executive-summary--architectural-pillars"><img src="https://img.shields.io/badge/Architecture_Pillars-1E293B?style=flat-square&logo=blueprint&logoColor=A78BFA" alt="Architecture Pillars" /></a>
-  <a href="#1-enterprise-cloud-landing-zone--governance"><img src="https://img.shields.io/badge/Landing_Zone-1E293B?style=flat-square&logo=microsoftazure&logoColor=38BDF8" alt="Landing Zone" /></a>
-  <a href="#3-container-platform-architecture-docker--aks"><img src="https://img.shields.io/badge/Docker_%26_K8s-1E293B?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker and K8s" /></a>
-  <a href="#4-devsecops-gitops--automated-cicd-pipelines"><img src="https://img.shields.io/badge/DevSecOps_CI/CD-1E293B?style=flat-square&logo=githubactions&logoColor=10B981" alt="DevSecOps" /></a>
-  <a href="#6-finops-observability--bcdr-resilience"><img src="https://img.shields.io/badge/FinOps_%26_Observability-1E293B?style=flat-square&logo=grafana&logoColor=F46800" alt="FinOps" /></a>
+  <a href="#featured-enterprise-repositories--architecture-projects"><img src="https://img.shields.io/badge/Flagship_Repos-27272A?style=flat-square&logo=github&logoColor=F59E0B" alt="Flagship Repos" /></a>
+  <a href="#executive-summary--architectural-pillars"><img src="https://img.shields.io/badge/Architecture_Pillars-27272A?style=flat-square&logo=blueprint&logoColor=F59E0B" alt="Architecture Pillars" /></a>
+  <a href="#1-enterprise-cloud-landing-zone--governance"><img src="https://img.shields.io/badge/Landing_Zone-27272A?style=flat-square&logo=microsoftazure&logoColor=F59E0B" alt="Landing Zone" /></a>
+  <a href="#3-container-platform-architecture-docker--aks"><img src="https://img.shields.io/badge/Docker_%26_K8s-27272A?style=flat-square&logo=docker&logoColor=F59E0B" alt="Docker and K8s" /></a>
+  <a href="#4-devsecops-gitops--automated-cicd-pipelines"><img src="https://img.shields.io/badge/DevSecOps_CI/CD-27272A?style=flat-square&logo=githubactions&logoColor=F59E0B" alt="DevSecOps" /></a>
+  <a href="#6-finops-observability--bcdr-resilience"><img src="https://img.shields.io/badge/FinOps_%26_Observability-27272A?style=flat-square&logo=grafana&logoColor=F59E0B" alt="FinOps" /></a>
 </p>
 
 <!-- CONTACT & PROFILE VIEWS BADGES -->
 <p>
-  <a href="mailto:singh.saurabh2292@gmail.com"><img src="https://img.shields.io/badge/Email-singh.saurabh2292%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/saurabh-kumar-682846328" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Saurabh_Kumar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <img src="https://komarev.com/ghpvc/?username=saurabh229295&label=Profile%20Views&color=00D2FF&style=for-the-badge" alt="Profile Views" />
+  <a href="mailto:singh.saurabh2292@gmail.com"><img src="https://img.shields.io/badge/Email-singh.saurabh2292%40gmail.com-27272A?style=for-the-badge&logo=gmail&logoColor=F59E0B" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/saurabh-kumar-682846328" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Saurabh_Kumar-27272A?style=for-the-badge&logo=linkedin&logoColor=F59E0B" alt="LinkedIn" /></a>
+  <img src="https://komarev.com/ghpvc/?username=saurabh229295&label=Profile%20Views&color=D97706&style=for-the-badge" alt="Profile Views" />
 </p>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A1120,50:00D2FF,100:0A1120&height=3" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:18181B,50:F59E0B,100:18181B&height=3" width="100%" alt="divider" />
 
 ## Featured Enterprise Repositories & Architecture Projects
 
@@ -110,7 +110,7 @@
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A1120,50:A78BFA,100:0A1120&height=3" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:18181B,50:D97706,100:18181B&height=3" width="100%" alt="divider" />
 
 ## Executive Summary & Architectural Pillars
 
@@ -137,7 +137,7 @@
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A1120,50:00D2FF,100:0A1120&height=3" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:18181B,50:F59E0B,100:18181B&height=3" width="100%" alt="divider" />
 
 ## 1. Enterprise Cloud Landing Zone & Governance
 
@@ -190,7 +190,7 @@ graph TD
 - **Private Endpoints Only:** `public_network_access_enabled = false` enforced across ACR and Key Vault with dedicated `privatelink.*` DNS zones.
 - **Micro-Segmentation:** NSGs at subnet boundaries paired with Calico `NetworkPolicy` inside Kubernetes namespaces (`default-deny` ingress).
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A1120,50:A78BFA,100:0A1120&height=3" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:18181B,50:D97706,100:18181B&height=3" width="100%" alt="divider" />
 
 ## 3. Container Platform Architecture (Docker & AKS)
 
@@ -214,7 +214,7 @@ flowchart LR
 | **Pod Identity & Secrets** | AKS OIDC Issuer + Workload Identity + Key Vault CSI rotation | Eliminates static secrets from Kubernetes `etcd` |
 | **Traffic & Resilience** | Helm charts with `HPA`, `livenessProbe`, `readinessProbe`, `ResourceQuota` | Automated horizontal scaling and self-healing rollouts |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A1120,50:00D2FF,100:0A1120&height=3" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:18181B,50:F59E0B,100:18181B&height=3" width="100%" alt="divider" />
 
 ## 4. DevSecOps, GitOps & Automated CI/CD Pipelines
 
@@ -247,7 +247,7 @@ sequenceDiagram
 | **4. Plan & Apply** | Protected `production` environment gate before apply/rollout | Requires peer & platform lead approval |
 | **5. Drift Detection** | Nightly `cron` execution detecting out-of-band portal edits | Notifies SRE/Network team immediately |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A1120,50:A78BFA,100:0A1120&height=3" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:18181B,50:D97706,100:18181B&height=3" width="100%" alt="divider" />
 
 ## 5. Enterprise Cloud & Kubernetes Migration Framework
 
@@ -260,7 +260,7 @@ Workloads transition into the Landing Zone through structured discovery, 6R disp
 | **Wave 3 (Prod Core)** | Tier-1 APIs & billing services | Refactor + Key Vault CSI | Blue/Green weighted cutover (10% --> 50% --> 100%) |
 | **Wave 4 (Stateful)** | Legacy COTS / ERP workloads | Rehost via Azure Migrate | Private Endpoint connectivity + Azure Backup policy |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A1120,50:00D2FF,100:0A1120&height=3" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:18181B,50:F59E0B,100:18181B&height=3" width="100%" alt="divider" />
 
 ## 6. FinOps, Observability & BCDR Resilience
 
@@ -274,7 +274,7 @@ Operational excellence combines unified observability across Azure Monitor and P
 | **Waste Reclamation & Budgets** | `Audit-UnattachedResources.ps1`, non-prod auto-stop & 80%/100% budgets | Eliminate orphaned disks/IPs and prevent budget overruns |
 | **BCDR & High Availability** | Zone-redundant ACR/AKS node pools, `PodDisruptionBudget`, remote state backups | Meets `99.95%` availability SLA with deterministic recovery |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A1120,50:A78BFA,100:0A1120&height=3" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:18181B,50:D97706,100:18181B&height=3" width="100%" alt="divider" />
 
 ## Core Engineering Toolchain
 
@@ -286,7 +286,7 @@ Operational excellence combines unified observability across Azure Monitor and P
 | **Observability & FinOps** | ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white) ![Azure Monitor](https://img.shields.io/badge/Azure_Monitor-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![Infracost](https://img.shields.io/badge/Infracost_FinOps-10B981?style=flat-square&logo=terraform&logoColor=white) |
 | **Automation & Scripting** | ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A1120,50:00D2FF,100:0A1120&height=3" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:18181B,50:F59E0B,100:18181B&height=3" width="100%" alt="divider" />
 
 ## Live GitHub Analytics & Engineering Activity
 
@@ -294,23 +294,23 @@ Operational excellence combines unified observability across Azure Monitor and P
 
 <p>
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=saurabh229295&theme=tokyonight&no-frame=true&no-bg=false&row=1&column=6" alt="GitHub Trophies" />
+    <img src="https://github-profile-trophy.vercel.app/?username=saurabh229295&theme=gruvbox&no-frame=true&no-bg=false&row=1&column=6" alt="GitHub Trophies" />
   </a>
 </p>
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=saurabh229295&show_icons=true&theme=tokyonight&bg_color=0A1120&title_color=00D2FF&icon_color=A78BFA&border_color=1E293B&hide_border=false" height="175" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saurabh229295&layout=compact&theme=tokyonight&bg_color=0A1120&title_color=00D2FF&border_color=1E293B&hide_border=false" height="175" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=saurabh229295&show_icons=true&theme=dark&bg_color=18181B&title_color=F59E0B&icon_color=FCD34D&text_color=E4E4E7&border_color=27272A&hide_border=false" height="175" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saurabh229295&layout=compact&theme=dark&bg_color=18181B&title_color=F59E0B&text_color=E4E4E7&border_color=27272A&hide_border=false" height="175" alt="Top Languages" />
 </p>
 
 <p>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=saurabh229295&theme=tokyonight&background=0A1120&border=1E293B&stroke=00D2FF&ring=00D2FF&fire=A78BFA&currStreakLabel=00D2FF" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=saurabh229295&theme=dark&background=18181B&border=27272A&stroke=F59E0B&ring=F59E0B&fire=D97706&currStreakLabel=F59E0B&sideLabels=E4E4E7&dates=A1A1AA" alt="GitHub Streak" />
 </p>
 
 <p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=saurabh229295&bg_color=0A1120&color=00D2FF&line=A78BFA&point=38BDF8&area=true&hide_border=false&border_color=1E293B" width="95%" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=saurabh229295&bg_color=18181B&color=E4E4E7&line=F59E0B&point=FCD34D&area=true&hide_border=false&border_color=27272A" width="95%" alt="Contribution Graph" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D2FF,50:1E3A8A,100:0A1120&height=120&section=footer&text=Built%20with%20Zero-Trust%20%26%20Automation%20First&fontSize=20&fontColor=F8FAFC&fontAlignY=65&animation=twinkling&fontFamily=Outfit" width="100%" alt="Footer Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D97706,45:27272A,100:18181B&height=120&section=footer&text=Built%20with%20Zero-Trust%20%26%20Automation%20First&fontSize=20&fontColor=FAFAFA&fontAlignY=65&animation=twinkling&fontFamily=Outfit" width="100%" alt="Footer Banner" />
 
 </div>
