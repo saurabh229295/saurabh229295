@@ -3,16 +3,16 @@
 <!-- ========================================================================= -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:18181B,65:27272A,100:92400E&height=180&section=header&text=Saurabh%20Kumar&fontSize=50&fontColor=FAFAFA&fontAlignY=38&desc=DevOps%20Network%20Engineer%20%7C%20Cloud%2C%20Kubernetes%20%26%20Zero-Trust%20Infrastructure&descAlignY=64&descSize=16&animation=fadeIn" width="100%" alt="Saurabh Kumar Banner" />
+<img src="assets/header-banner.svg" width="100%" alt="Saurabh Kumar Banner" />
 
 <!-- DUAL ANIMATED TYPING SVGs -->
 <p>
   <a href="https://github.com/saurabh229295">
-    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&duration=3200&pause=900&color=F59E0B&center=true&vCenter=true&width=900&lines=DevOps+Network+Engineer+%7C+Cloud+Solutions+Architect;Kubernetes+(AKS)+%26+Docker+Platform+Specialist;Terraform+IaC+%7C+Zero-Trust+Hub-Spoke+Networking" alt="Senior Role Titles" />
+    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&duration=3200&pause=900&color=D97706&center=true&vCenter=true&width=900&lines=DevOps+Network+Engineer+%7C+Cloud+Solutions+Architect;Kubernetes+(AKS)+%26+Docker+Platform+Specialist;Terraform+IaC+%7C+Zero-Trust+Hub-Spoke+Networking" alt="Senior Role Titles" />
   </a>
   <br />
   <a href="https://github.com/saurabh229295">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3500&pause=1000&color=D4D4D8&center=true&vCenter=true&width=900&lines=Hub-Spoke+Firewalls+%E2%80%A2+Private+AKS+%E2%80%A2+Multi-Stage+Docker+%E2%80%A2+Helm;DevSecOps+Pipelines+%E2%80%A2+Drift+Detection+%E2%80%A2+FinOps+%26+Prometheus+Observability" alt="Key Architectural Focus Areas" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3500&pause=1000&color=52525B&center=true&vCenter=true&width=900&lines=Hub-Spoke+Firewalls+%E2%80%A2+Private+AKS+%E2%80%A2+Multi-Stage+Docker+%E2%80%A2+Helm;DevSecOps+Pipelines+%E2%80%A2+Drift+Detection+%E2%80%A2+FinOps+%26+Prometheus+Observability" alt="Key Architectural Focus Areas" />
   </a>
 </p>
 
@@ -305,6 +305,6 @@ Operational excellence combines unified observability across Azure Monitor and P
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=saurabh229295&theme=gruvbox" width="85%" alt="GitHub Profile Activity Summary" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:92400E,35:27272A,100:18181B&height=100&section=footer&text=Built%20with%20Zero-Trust%20%26%20Automation%20First&fontSize=18&fontColor=FAFAFA&fontAlignY=50&animation=fadeIn" width="100%" alt="Footer Banner" />
+<img src="assets/footer-banner.svg" width="100%" alt="Footer Banner" />
 
 </div>
