@@ -3,7 +3,7 @@
 <!-- ========================================================================= -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:18181B,55:27272A,100:D97706&height=210&section=header&text=Saurabh%20Kumar&fontSize=56&fontColor=FAFAFA&fontAlignY=38&desc=DevOps%20Network%20Engineer%20%7C%20Cloud%2C%20Kubernetes%20%26%20Zero-Trust%20Infrastructure&descAlignY=62&descSize=18&animation=twinkling&fontFamily=Outfit" width="100%" alt="Saurabh Kumar Banner" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:18181B,65:27272A,100:92400E&height=180&section=header&text=Saurabh%20Kumar&fontSize=50&fontColor=FAFAFA&fontAlignY=38&desc=DevOps%20Network%20Engineer%20%7C%20Cloud%2C%20Kubernetes%20%26%20Zero-Trust%20Infrastructure&descAlignY=64&descSize=16&animation=fadeIn" width="100%" alt="Saurabh Kumar Banner" />
 
 <!-- DUAL ANIMATED TYPING SVGs -->
 <p>
@@ -293,12 +293,6 @@ Operational excellence combines unified observability across Azure Monitor and P
 <div align="center">
 
 <p>
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=saurabh229295&theme=gruvbox&no-frame=true&no-bg=false&row=1&column=6" alt="GitHub Trophies" />
-  </a>
-</p>
-
-<p>
   <img src="https://github-readme-stats.vercel.app/api?username=saurabh229295&show_icons=true&theme=dark&bg_color=18181B&title_color=F59E0B&icon_color=FCD34D&text_color=E4E4E7&border_color=27272A&hide_border=false" height="175" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saurabh229295&layout=compact&theme=dark&bg_color=18181B&title_color=F59E0B&text_color=E4E4E7&border_color=27272A&hide_border=false" height="175" alt="Top Languages" />
 </p>
@@ -308,9 +302,9 @@ Operational excellence combines unified observability across Azure Monitor and P
 </p>
 
 <p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=saurabh229295&bg_color=18181B&color=E4E4E7&line=F59E0B&point=FCD34D&area=true&hide_border=false&border_color=27272A" width="95%" alt="Contribution Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=saurabh229295&theme=gruvbox" width="85%" alt="GitHub Profile Activity Summary" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D97706,45:27272A,100:18181B&height=120&section=footer&text=Built%20with%20Zero-Trust%20%26%20Automation%20First&fontSize=20&fontColor=FAFAFA&fontAlignY=65&animation=twinkling&fontFamily=Outfit" width="100%" alt="Footer Banner" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:92400E,35:27272A,100:18181B&height=100&section=footer&text=Built%20with%20Zero-Trust%20%26%20Automation%20First&fontSize=18&fontColor=FAFAFA&fontAlignY=50&animation=fadeIn" width="100%" alt="Footer Banner" />
 
 </div>
